@@ -4,6 +4,8 @@ An automated engine that transforms rough Excel drafts into professionally forma
 
 No manual numbering, no tedious margin adjustments, and no complex formatting required.
 
+<a href="https://github.com/jiraiya78/Tendering-BQ-Engine/releases/download/alpha/TenderProject.exe">Download</a>
+
 <img width="626" height="819" alt="image" src="https://github.com/user-attachments/assets/b6788a93-d3c0-4868-b875-92f3b5c72fa5" />
 
 ---
